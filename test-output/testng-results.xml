@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="3" passed="3" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-09-14T13:53:37 IST" name="All Test Suite" finished-at="2025-09-14T13:53:43 IST" duration-ms="6081">
+    <groups>
+    </groups>
+    <test started-at="2025-09-14T13:53:37 IST" name="C:/Users/DELL/IdeaProjects/Selenium_29_July" finished-at="2025-09-14T13:53:43 IST" duration-ms="6081">
+      <class name="TestNG.Basics.NeedOfTestNG">
+        <test-method signature="myFirstTestNgScript()[pri:0, instance:TestNG.Basics.NeedOfTestNG@6b927fb]" started-at="2025-09-14T13:53:37 IST" name="myFirstTestNgScript" finished-at="2025-09-14T13:53:42 IST" duration-ms="4769" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- myFirstTestNgScript -->
+        <test-method signature="test()[pri:0, instance:TestNG.Basics.NeedOfTestNG@6b927fb]" started-at="2025-09-14T13:53:37 IST" name="test" finished-at="2025-09-14T13:53:43 IST" duration-ms="5399" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- test -->
+        <test-method signature="myFirstTestNgScript2()[pri:0, instance:TestNG.Basics.NeedOfTestNG@6b927fb]" started-at="2025-09-14T13:53:37 IST" name="myFirstTestNgScript2" finished-at="2025-09-14T13:53:43 IST" duration-ms="6030" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- myFirstTestNgScript2 -->
+      </class> <!-- TestNG.Basics.NeedOfTestNG -->
+    </test> <!-- C:/Users/DELL/IdeaProjects/Selenium_29_July -->
+  </suite> <!-- All Test Suite -->
+</testng-results>
