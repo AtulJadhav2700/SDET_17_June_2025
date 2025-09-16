@@ -25,7 +25,6 @@ public class NeedOfTestNG {
 
     @Test
     public static void test() throws InterruptedException {
-
         WebDriver driver = new ChromeDriver();
 
         driver.navigate().to("https://miro.com/");
